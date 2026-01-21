@@ -1,0 +1,20 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel</title>
+</head>
+<body>
+    <div style="display:flex;">
+        <aside style="width:200px; background:#eee; height:100vh;">
+            <ul>
+                <li><a asp-controller="Admin" asp-action="Dashboard">Dashboard</a></li>
+                <li><a asp-controller="Admin" asp-action="Settings">Settings</a></li>
+            </ul>
+        </aside>
+
+        <main style="flex:1; padding:20px;">
+            @RenderBody()
+        </main>
+    </div>
+</body>
+</html>
